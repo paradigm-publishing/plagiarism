@@ -317,3 +317,51 @@ msgstr "iThenticate"
 
 msgid "plugins.generic.plagiarism.similarity.error.title"
 msgstr "Similarity report generation failed"
+
+msgid "plugins.generic.plagiarism.action.submitSubmission.eulaUpdated"
+msgstr "Turnitin has updated its EULA. Please try again to review and accept the new terms."
+
+msgid "plugins.generic.plagiarism.action.submitSubmission.missingPrimaryAuthor.error"
+msgstr "Can not run plagiarism check on a submission with no primary author for current publication."
+
+msgid "plugins.generic.plagiarism.file.statusText.waitingOnReportSchedule"
+msgstr "Waiting to schedule similarity report generation process."
+
+msgid "plugins.generic.plagiarism.file.statusText.reportScheduleCompletd"
+msgstr "Similarity report generation has been scheduled successfully."
+
+msgid "plugins.generic.plagiarism.file.statusText.waitingOnSimilarityScore"
+msgstr "Waiting to generate similarity result."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.reconcile.description"
+msgstr "Consolidate to one site webhook per credential scope and clean up legacy per-context webhooks (supports --dry-run and --prune)"
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.work.description"
+msgstr "Simulate iThenticate webhooks for local testing by polling pending files (test mode only, 10 cycles default)"
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.delete.description"
+msgstr "Delete the webhook for iThenticate account for a given context path"
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.credentials.missing"
+msgstr "API credentials required. Provide --api-url and --api-key, or --context to use stored credentials."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.includeApi.nothingToDelete"
+msgstr "No webhook found at iThenticate API for this context. Nothing to delete."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.includeApi.list.empty"
+msgstr "No webhooks found at iThenticate API for the provided credentials."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.nothingToDelete"
+msgstr "No webhook found in the database for this context. Use --include-api to also check the iThenticate API."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.deleted.notFoundAtApi"
+msgstr "Webhook {$webhookId} was not found at iThenticate API (may have been deleted already). Cleaning up local database record."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.deleted.dbPreserved"
+msgstr "Deleted webhook {$deletedId} differs from the database record ({$dbId}). Database record preserved."
+
+msgid "plugins.generic.plagiarism.tools.registerWebhooks.webhook.includeApi.validateDbMismatch"
+msgstr "Note: Validated webhook {$validatedId} (from API) differs from database record ({$dbId})."
+
+msgid "plugins.generic.plagiarism.error.withDetail"
+msgstr "{$message} ({$detail})"
